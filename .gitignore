@@ -1,0 +1,6 @@
+# 探针运行日志（含 ipconfig /all 的主机名、网卡与 DNS 配置，请勿提交）
+probe_logs/
+
+# Python
+__pycache__/
+*.pyc
